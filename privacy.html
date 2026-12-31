@@ -25,7 +25,7 @@
 
   <main id="main" class="wrap policy">
     <h1>Privacy Policy</h1>
-    <p class="meta">THE GREY AREA (@areathegrey) · Effective date: December 20, 2026 · Last updated: December 20, 2026</p>
+    <p class="meta">THE GREY AREA (@areathegrey) · Effective date: December 20, 2026 · Last updated: December 31, 2026</p>
 
     <div class="callout">
       <strong>Summary:</strong> This website uses no advertising, no cookies, no analytics scripts and no third-party trackers. <strong>grey-area-analytics</strong> is a private internal tool that uses <strong>YouTube API Services</strong> to read performance statistics for THE GREY AREA's own YouTube channel with read-only permission and, if enabled, insights for our own Instagram account through Meta's Instagram API with Unified Login. It never accesses the accounts of people who visit this website or watch our videos. We do not sell this data.
@@ -80,7 +80,7 @@
 
     <h2 id="data-accessed">5. Data accessed</h2>
     <p>With the owner's authorization, the tool accesses the following for <strong>THE GREY AREA's own accounts only</strong>:</p>
-    <h3>YouTube (currently authorized, read-only)</h3>
+    <h3>YouTube (owner-authorized, read-only)</h3>
     <ul>
       <li><strong>YouTube Data API v3</strong> (permission <code>youtube.readonly</code>): channel and video information for our own channel, such as video titles, publication dates, and counts of views, likes and comments.</li>
       <li><strong>YouTube Analytics API v2</strong> (permission <code>yt-analytics.readonly</code>): performance reports for our own videos, such as views, engaged views, watch time, average view duration, average percentage viewed, audience-retention data and traffic sources.</li>
@@ -108,7 +108,8 @@
     <ul>
       <li>The tool, its local SQLite database, local backups, generated reports and credential files run in <strong>Grok Bot's hosted computing environment, operated by xAI</strong>, which the owner uses to run THE GREY AREA's internal operations and reporting. The data is therefore processed on infrastructure operated by xAI as part of that service.</li>
       <li>Within that environment, credential files are restricted by file permissions: the folder is accessible only to its owner account (permissions 0700) and each credential file only to its owner account (permissions 0600).</li>
-      <li>Other third parties involved: <strong>Google</strong> (YouTube API Services, which provide the YouTube data), <strong>Meta</strong> (Instagram API, if enabled) and <strong>GitHub</strong> (hosting this public website only; no analytics data is stored on GitHub).</li>
+      <li><strong>Private off-machine backups:</strong> sanitized copies of the non-sensitive operational SQLite analytics database and generated reports (excluding all credentials and tokens) are backed up to THE GREY AREA's private, owner-only Google Drive account (<code>thegreyarea.channel509@gmail.com</code>).</li>
+      <li>Other third parties involved: <strong>Google</strong> (YouTube API Services, which provide the YouTube data, and private owner-only Google Drive backups), <strong>Meta</strong> (Instagram API, if enabled) and <strong>GitHub</strong> (hosting this public website only; no analytics data is stored on GitHub).</li>
       <li>We do not sell analytics data or use it for advertising.</li>
     </ul>
 
@@ -137,7 +138,7 @@
       <li>revokes the authorization with the platform where applicable;</li>
       <li>deletes the locally stored tokens (and, on request, the client credentials);</li>
       <li>deletes the platform's rows from the local analytics database;</li>
-      <li>removes the platform's data from local database backup copies; and</li>
+      <li>removes the platform's data from local database backup copies and from private owner-only Google Drive backups; and</li>
       <li>deletes or redacts generated reports and exports that contain the platform's data.</li>
     </ul>
     <p><strong>Deadlines:</strong> for YouTube data, deletion is carried out as soon as possible and within <strong>7 calendar days</strong> of a deletion request or of revocation through our procedure, and within <strong>30 calendar days</strong> of revocation through Google's security settings. For Instagram data, deletion is carried out promptly and as soon as reasonably possible. Deleting data stored by grey-area-analytics does not affect data stored by YouTube or Meta; to manage data on those services, use YouTube, Google or Instagram directly.</p>
